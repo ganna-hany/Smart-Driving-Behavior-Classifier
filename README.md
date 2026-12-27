@@ -19,7 +19,7 @@ The four classes are **Sudden Acceleration**, **Sudden Brake**, **Sudden Right T
 
 ## Python in this project
 
-Everything is written in Python. The parts below are plain Python code, not notebook output.
+
 
 | Area | What was written in Python |
 | --- | --- |
