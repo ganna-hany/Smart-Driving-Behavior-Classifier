@@ -15,11 +15,7 @@ The four classes are **Sudden Acceleration**, **Sudden Brake**, **Sudden Right T
 | --- | --- | --- | --- |
 | Random Forest | **96.83%** | 0.965 | 189 |
 
-## Screenshots
 
-<!-- Add your own screenshots to a docs/ folder with these names -->
-![Prediction page](docs/gui_prediction.png)
-![Model evaluation page](docs/gui_evaluation.png)
 
 ## Python in this project
 
